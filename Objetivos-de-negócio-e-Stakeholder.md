@@ -6,9 +6,9 @@ _Se você tiver que resumir este produto em três objetivos para seus usuários,
 3.	Visualizar tendências e informações ao longo do tempo.
 4.	Visualizar o estado de um livro a qualquer momento.
 
-### Interessados / Stakeholder
+### Interessados / Stakeholders
 
-|Stakeholder / Usuários     | Interesse           |
+|Stakeholder / Usuário     | Interesse           |
 | ------------- |:-------------:|
 | Docentes (Professores)| Obter livros emprestados, verificar se determinado livro está disponível e ser identificado com segurança. |
 | Discentes (alunos)    | Obter livros emprestados, verificar se determinado livro está disponível e ser identificado com segurança.      |
