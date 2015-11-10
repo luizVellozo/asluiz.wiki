@@ -45,7 +45,7 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 	</tr>
         <tr>
 		<th>Critério 2</th>
-		<td>Um usuário deve ser identificado por identificados pelo nome e matrícula.</td>
+		<td>Um usuário deve ser identificado pelo nome e matrícula.</td>
 	</tr>
 </table>
 
@@ -95,7 +95,22 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 </table>
 <table>
 	<tr>
-		<th colspan="2">História 5. Analise histórica dos empréstimos</th>
+		<th colspan="2">História 5. Consulta ao Acervo</th>
+	</tr>
+	<tr>
+		<th>Descrição</th>
+		<td><b>Como um</b> [usuário]
+			<b>Eu preciso</b> [consultar livros cadastrados]
+			<b>Para que eu possa</b> [verificar se determinado livro está disponível.].</td>
+	</tr>
+	<tr>
+		<th>Critério 1</th>
+		<td> Com os livros registrados deve possível consultar as informações de determinado livro.</td>
+	</tr>
+</table>
+<table>
+	<tr>
+		<th colspan="2">História 6. Analise histórica dos empréstimos</th>
 	</tr>
 	<tr>
 		<th>Descrição</th>
