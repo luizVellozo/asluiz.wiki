@@ -15,9 +15,9 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 	</tr>
 	<tr>
 		<th>Descrição</th>
-		<td>Como um [Funcionário]
-			Eu preciso [Cadastrar um cadastrar um livro]
-			Para que eu possa [Realizar empréstimos].</td>
+		<td><b>Como um</b> [Funcionário]
+			<b>Eu preciso</b> [Cadastrar um cadastrar um livro]
+			<b>Para que eu possa</b> [Realizar empréstimos].</td>
 	</tr>
 	<tr>
 		<th>Critério 1</th>
@@ -35,9 +35,9 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 	</tr>
 	<tr>
 		<th>Descrição</th>
-		<td>Como um [Funcionário]
-			Eu preciso [Cadastrar usuários que pegaram livros emprestados]
-			Para que eu possa [Realizar empréstimos].</td>
+		<td><b>Como um</b> [Funcionário]
+			<b>Eu preciso</b> [Cadastrar usuários que pegaram livros emprestados]
+			<b>Para que eu possa</b> [Realizar empréstimos].</td>
 	</tr>
 	<tr>
 		<th>Critério 1</th>
@@ -55,9 +55,9 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 	</tr>
 	<tr>
 		<th>Descrição</th>
-		<td>Como um [Gestor da Biblioteca]
-			Eu preciso [Cadastrar funcionários que liberam livros emprestados]
-			Para que eu possa [Observar facilidade na realização dos empréstimos].</td>
+		<td><b>Como um</b> [Gestor da Biblioteca]
+			<b>Eu preciso</b> [Cadastrar funcionários que liberam livros emprestados]
+			<b>Para que eu possa</b> [Observar facilidade na realização dos empréstimos].</td>
 	</tr>
 	<tr>
 		<th>Critério 1</th>
@@ -75,9 +75,9 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 	</tr>
 	<tr>
 		<th>Descrição</th>
-		<td>Como um [Funcionário]
-			Eu preciso [Cadastrar empréstimos]
-			Para que eu possa [Liberar livros emprestados].</td>
+		<td><b>Como um</b> [Funcionário]
+			<b>Eu preciso</b> [Cadastrar empréstimos]
+			<b>Para que eu possa</b> [Liberar livros emprestados].</td>
 	</tr>
 	<tr>
 		<th>Critério 1</th>
@@ -99,9 +99,9 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 	</tr>
 	<tr>
 		<th>Descrição</th>
-		<td>Como um [Gestor da Biblioteca]
-			Eu preciso [consultar registros de empréstimos]
-			Para que eu possa [visualizar tendências e informações sobre empréstimos ao longo do tempo].</td>
+		<td><b>Como um</b> [Gestor da Biblioteca]
+			<b>Eu preciso</b> [consultar registros de empréstimos]
+			<b>Para que eu possa</b> [visualizar tendências e informações sobre empréstimos ao longo do tempo].</td>
 	</tr>
 	<tr>
 		<th>Critério 1</th>
