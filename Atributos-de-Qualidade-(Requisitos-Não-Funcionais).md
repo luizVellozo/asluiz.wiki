@@ -5,7 +5,7 @@ funcionais ou da aplicação como um todo. Por exemplo, para o atributo
 desempenho, descrevendo o tempo máximo de resposta do sistema após a
 confirmação do registro da devolução do item.
 
-|Tipo: Manutenibilidade| Cenário: Mudanças no código sem recopilação|
+|Tipo: Manutenibilidade| Cenário: Mudanças no código em tempo viável|
 | ------------- |:-------------|
 | Fonte| O desenvolvedor|
 | Estimulo| Quando: modificações em diferentes partes do sistema provindas de solicitações de usuários.|
