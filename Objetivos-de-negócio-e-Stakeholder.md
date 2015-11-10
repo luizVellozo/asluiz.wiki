@@ -13,6 +13,12 @@ _Se você tiver que resumir este produto em três objetivos para seus usuários,
 
 ### Interessados / Stakeholders
 
+Stakeholders: pessoas ou organizações interessadas em uma
+aplicação.
+
+> L. Bass, P. Clements, and R. Kazman. Software Architecture in
+> Practice. Addison-Wesley, 2012
+
 |Stakeholder / Usuário     | Interesse           |
 | ------------- |:-------------:|
 | Docentes (Professores)| Obter livros emprestados, verificar se determinado livro está disponível e ser identificado com segurança. |
