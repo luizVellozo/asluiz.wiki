@@ -87,3 +87,18 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 		<td>Cada usuário só pode ter no máximo 3 livros emprestados ao mesmo tempo.</td>
 	</tr>
 </table>
+<table>
+	<tr>
+		<th colspan="2">História 5. Analise histórica dos empréstimos</th>
+	</tr>
+	<tr>
+		<th>Descrição</th>
+		<td>Como um [Gestor da Biblioteca]
+			Eu preciso [consultar registros de empréstimos]
+			Para que eu possa [visualizar tendências e informações sobre empréstimos ao longo do tempo].</td>
+	</tr>
+	<tr>
+		<th>Critério 1</th>
+		<td> Com os empréstimos representados e registrados é possível analisar suas informações ao longo do tempo, sob a perspectiva de Livro, Requisitante e Funcionário que autorizou o empréstimo.</td>
+	</tr>
+</table>
