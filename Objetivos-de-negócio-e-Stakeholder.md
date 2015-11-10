@@ -3,8 +3,7 @@ _Se você tiver que resumir este produto em três objetivos para seus usuários,
 
 1.	Aperfeiçoar acesso ao acervo.
 2.	Administrar empréstimos de forma eficiente.
-3.	Visualizar tendências e informações ao longo do tempo.
-4.	Visualizar o estado de um livro a qualquer momento.
+3.	Visualizar tendências e informações sobre empréstimos ao longo do tempo.
 
 ### Interessados / Stakeholders
 
