@@ -31,7 +31,7 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 
 <table>
 	<tr>
-		<th colspan="2">História 2. Cadastro de usuários</th>
+		<th colspan="2">História 2. Cadastro de Usuários</th>
 	</tr>
 	<tr>
 		<th>Descrição</th>
@@ -76,12 +76,12 @@ _O que se precisa ter no sistema para que alcance seus objetivo? Para que os obj
 	<tr>
 		<th>Descrição</th>
 		<td><b>Como um</b> [Funcionário]
-			<b>Eu preciso</b> [Cadastrar empréstimos]
-			<b>Para que eu possa</b> [Liberar livros emprestados].</td>
+			<b>Eu preciso</b> [Realizar empréstimos]
+			<b>Para que eu possa</b> [Livros sejam emprestados].</td>
 	</tr>
 	<tr>
 		<th>Critério 1</th>
-		<td> O sistema deve representar um empréstimo feito por um funcionário para um usuário da biblioteca.</td>
+		<td> O sistema deve informar que um empréstimo feito por um funcionário para um usuário da biblioteca foi realizado.</td>
 	</tr>
         <tr>
 		<th>Critério 2</th>
