@@ -1,4 +1,10 @@
 ### Objetivos de negócio
+
+Objetivos de Negócio: objetivos de uma organização
+que direcionam o desenvolvimento de uma aplicação.
+Por exemplo: “atender objetivos financeiros” ou
+“otimizar processos de negócio”.
+
 _Se você tiver que resumir este produto em três objetivos para seus usuários, quais seriam eles?_
 
 1.	Aperfeiçoar acesso ao acervo.
