@@ -1,6 +1,11 @@
 ### Histórias de Usuários (Requisitos Funcionais)
 
-   Requisitos funcionais são as características ou funções que o sistema deve possuir para atender seu objetivo. 
+Requisitos Funcionais: o que o sistema deve fazer. Por exemplo: “com o
+objetivo de manter o controle de estoque, um funcionário deve registrar a
+devolução quando os itens são devolvidos”.
+> L. Bass, P. Clements, and R. Kazman. Software Architecture in
+> Practice. Addison-Wesley, 2012
+São as características ou funções que o sistema deve possuir para atender seu objetivo.
 _O que se precisa ter no sistema para que alcance seus objetivo? Para que os objetivos de negócio sejam entregues aos Stakeholders._
 
 <table>
