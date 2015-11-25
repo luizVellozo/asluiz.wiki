@@ -23,11 +23,20 @@ confirmação do registro da devolução do item.
 | Resposta| Deve retornar o resultado, nem que seja parcial, em menos de 3s.|
 | Medido por| A requisição e renderização das informações deve ser executada em menos de 3 segundos|
 
-|Tipo: Testabilidade| Cenário: Cobertura de teste total |
+|Tipo: Disponibilidade| Cenário: Acesso via web(http) |
+| ------------- |:-------------|
+| Fonte| O usuário|
+| Estimulo| Quando: executar consultas e empréstimos.|
+| Artefato| O sistema.|
+| Ambiente| Em execução.|
+| Resposta| Deve estar disponível para acesso via web browser.|
+| Medido por| Disponibilidade do serviço com proporção mínima de 99% de falhas, quando online.|
+
+|Tipo: Testabilidade| Cenário: Cobertura de teste |
 | ------------- |:-------------|
 | Fonte| O desenvolvedor|
 | Estimulo| Quando: empacotar o sistema.|
 | Artefato| O código fonte.|
 | Ambiente| Em desenvolvimento.|
 | Resposta| Deve o script de build deve informar a cobertura de testes.|
-| Medido por| A cobertura não deve ser inferior a 100%.|
+| Medido por| A cobertura deve ser informada.|
