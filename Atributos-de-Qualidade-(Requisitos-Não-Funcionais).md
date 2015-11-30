@@ -38,5 +38,5 @@ confirmação do registro da devolução do item.
 | Estimulo| Quando: empacotar o sistema.|
 | Artefato| O código fonte.|
 | Ambiente| Em desenvolvimento.|
-| Resposta| Deve o script de build deve informar a cobertura de testes.|
+| Resposta| O script de build deve informar a cobertura de testes.|
 | Medido por| A cobertura deve ser informada.|
